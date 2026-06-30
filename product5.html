@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Product Listing Page</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+      text-align: center;
+    }
+
+    select {
+      padding: 5px;
+      margin: 10px;
+    }
+
+    .product {
+      background: white;
+      width: 300px;
+      margin: 10px auto;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px gray;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Product Listing Page</h2>
+
+<!-- FILTER -->
+<label>Filter by Category:</label>
+<select id="filter" onchange="render()">
+  <option value="all">All</option>
+  <option value="electronics">Electronics</option>
+  <option value="fashion">Fashion</option>
+</select>
+
+<!-- SORT -->
+<label>Sort by:</label>
+<select id="sort" onchange="render()">
+  <option value="none">None</option>
+  <option value="low">Price Low → High</option>
+  <option value="high">Price High → Low</option>
+  <option value="rating">Rating High → Low</option>
+</select>
+
+<hr>
+
+<div id="products"></div>
+
+<script src="product5.js"></script>
+
+</body>
+</html>
